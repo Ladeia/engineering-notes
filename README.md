@@ -31,3 +31,12 @@ The reading backlog is planned. Notes will be added as each topic is studied and
 ## Related projects
 
 [Architecture Lab](https://github.com/Ladeia/architecture-lab) · [Personal website](https://antonioladeia.com/) · [Blog](https://www.antonioladeia.com/blog/)
+
+## Repository guide
+
+- [Roadmap](ROADMAP.md)
+- [Contribution guidelines](CONTRIBUTING.md)
+- [Agent instructions](AGENTS.md)
+- [Reading note template](templates/reading-note.md) and [technical note template](templates/technical-note.md)
+
+Run `python3 scripts/check_docs.py` to validate the initial documentation baseline.
