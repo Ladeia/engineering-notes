@@ -1,0 +1,10 @@
+# Local and generated files
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+_site/
